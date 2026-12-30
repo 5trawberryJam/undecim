@@ -1,5 +1,15 @@
 # Patch notes
 
+## 0.9.0, 2026-12-30
+- **Keyboard feel:** Every keyboard is different, and now yours can fit. Touch decides how hard you need to press, and Soft to hard decides how much louder a hard press is. You'll find both in Settings, under Keyboard.
+- **See your playing:** While you set the feel, play a few notes. Each one lands on a curve that runs from blue for soft to red for loud, the same colors as the notes in the piano roll.
+- **Bigger bends:** The pitch wheel can now reach up to two octaves. Two semitones is still the usual, and 12 gives you a whole octave each way.
+- **Bends that stay in character:** Pull a cello up an octave with the wheel and it still sounds like a cello, not like a tape running too fast.
+- **Bends you can record and draw:** A recorded bend keeps its full reach, and the Pitch lane stretches to fit it.
+- **Light sound:** Playing live, or running a big project? Light needs up to 40% less of your processor, and saves the most with big string sections. Exported audio always gets the full sound.
+- **Faster rooms:** The microphones and rooms now need less work in full quality too, and sound just the same.
+- **Tidier settings:** Settings now has three pages: Look, Sound and Keyboard. It opens on the one you used last.
+
 ## 0.8.1, 2026-12-29
 - **A name of its own:** Instrument XI is now called Undecim, Latin for eleven, so the logo still fits. Your songs, settings, and Logic and Cubase projects stay as they are.
 - **Updates without a key:** The app now finds new versions on its public download page. Nothing to set up, and no key that runs out after a year.
