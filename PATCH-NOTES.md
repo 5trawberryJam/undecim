@@ -1,5 +1,14 @@
 # Patch notes
 
+## 0.10.0, 2026-12-31
+- **Older versions:** Changed your mind about last night's edit? Every time you save, Undecim keeps what the song was before. Go back to any of them under File > Older versions, and undo if you liked the newer one better after all.
+- **A safety net for long sessions:** If you work for a long time in the app without saving, it also keeps an older version every ten minutes.
+- **As many as you like:** Keep 5, 10, 20 or 50 older versions of each song. They live with the app's own files, so your song folders stay tidy.
+- **Backups at your pace:** The backup that rescues your work after a crash can follow every 5 seconds, every 30, every minute or every 5 minutes.
+- **Start your way:** Always write for cello at 92 bpm? Choose the first instrument, tempo and tuning that every new song starts with. It's all in Settings, under Songs.
+- **Your kind of players:** New songs, and every instrument you add, can start with the Personality and number of players you like best.
+- **Safe for your old songs:** These choices only count for new songs. Everything you have already written sounds exactly as it did.
+
 ## 0.9.0, 2026-12-30
 - **Keyboard feel:** Every keyboard is different, and now yours can fit. Touch decides how hard you need to press, and Soft to hard decides how much louder a hard press is. You'll find both in Settings, under Keyboard.
 - **See your playing:** While you set the feel, play a few notes. Each one lands on a curve that runs from blue for soft to red for loud, the same colors as the notes in the piano roll.
