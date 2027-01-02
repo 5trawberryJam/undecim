@@ -1,5 +1,14 @@
 # Patch notes
 
+## 0.11.0, 2027-01-02
+- **Make it bigger (or smaller):** Pick an interface size from 75% to 200% in Settings, under Look. Text, notes and buttons all grow together and stay sharp. In the app, Cmd and + or - does it too, and Cmd and 0 brings back the usual size.
+- **It always fits:** Sizes that are too big for your screen are grayed out, and the window makes room by itself.
+- **More music on screen:** At 75% you see a lot more bars and instruments at once. Handy for big scores.
+- **Audio settings have a new home:** The app's audio settings moved from a plain window into Settings, under Audio. Choose your speakers or headphones, the channels and the sample rate, and press Test to hear if it works.
+- **See your delay:** The app now shows how many milliseconds pass between pressing a key and hearing it, and you choose how short it should be.
+- **Pick your keyboards:** Switch each connected MIDI keyboard on or off in the same place.
+- **No silent surprises:** If an output refuses a setting, the app goes back to the one that worked.
+
 ## 0.10.0, 2026-12-31
 - **Older versions:** Changed your mind about last night's edit? Every time you save, Undecim keeps what the song was before. Go back to any of them under File > Older versions, and undo if you liked the newer one better after all.
 - **A safety net for long sessions:** If you work for a long time in the app without saving, it also keeps an older version every ten minutes.
